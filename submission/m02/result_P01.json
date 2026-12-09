@@ -1,0 +1,218 @@
+{
+  "case_id": "P01",
+  "result": {
+    "deliverables": [
+      {
+        "passage": "E01",
+        "original_index": 2,
+        "replacement": "混合式教学整合线上学习资源与线下课堂活动，受到研究与实践的持续关注。",
+        "kept": false,
+        "rationale": "删除时代背景套话与拔高表态，落点为具体命题。"
+      },
+      {
+        "passage": "E02",
+        "original_index": 3,
+        "replacement": "本研究拟回答两个问题：一是混合式教学环境下学生的自主学习投入水平是否显著高于传统课堂基线；二是自主学习投入是否对期末成绩具有正向预测作用。两者均为待检验假设，本研究不预设结论。",
+        "kept": false,
+        "rationale": "去掉机械并列标记；保留两个研究问题与\"待检验假设、不预设结论\"状态。"
+      },
+      {
+        "passage": "E03",
+        "original_index": 4,
+        "replacement": "数据来源于两部分：学习平台自动记录的 214 名学生一学期内的登录、视频观看与讨论发帖行为数据，以及期末自评问卷（回收有效问卷 198 份）。平台行为数据反映实际学习行为，问卷数据为学生自报，二者来源不同、不能互相替代。",
+        "kept": false,
+        "rationale": "合并句式；保留 214 名学生、一学期、198 份与\"行为数据 vs 自报、不能互相替代\"区分。"
+      },
+      {
+        "passage": "E04",
+        "original_index": 5,
+        "replacement": "结果显示，混合式班级的平均投入指数（M = 62.4，SD = 14.8）显著高于传统班级（M = 51.7，SD = 15.3），t(212) = 4.31，p < 0.001，即混合式班级投入水平更高，差异方向为正向且达到统计显著。",
+        "kept": false,
+        "rationale": "轻改；全部统计量与方向表述保留。"
+      },
+      {
+        "passage": "E05",
+        "original_index": 6,
+        "replacement": "上述结果与本研究结果部分一致，此处不再重复。",
+        "kept": false,
+        "rationale": "删除趋势重报与套话；保留过渡句功能，数据已由 E04 呈现。"
+      },
+      {
+        "passage": "E06",
+        "original_index": 7,
+        "replacement": "投入水平提升或与平台提供的即时反馈和灵活进度安排有关，这一解释与自我决定理论的预期一致；但本研究为相关设计，该机制仍属推测性解释，不能据此作出因果推论。",
+        "kept": false,
+        "rationale": "删除冗余句式；保留机制候选、自我决定理论、\"相关设计、推测、不能因果推论\"边界。"
+      },
+      {
+        "passage": "E07",
+        "original_index": 8,
+        "replacement": "本研究采用 Fredricks 等（2004）提出的行为、情感与认知三维投入模型作为框架；其中\"投入包含行为、情感与认知三个维度\"出自该文献，而本研究将其操作化为平台行为指标，这一操作化方式系本研究自行设定，不应归于该文献。",
+        "kept": false,
+        "rationale": "重排句式；引文落点完整保留（三维模型属 Fredricks 等（2004）、操作化为平台行为指标系本研究自行设定、不应归于该文献）。"
+      },
+      {
+        "passage": "E08",
+        "original_index": 9,
+        "replacement": "本研究样本仅来自某省属高校两门通识课程，向其他院校、学科或课程类型的推广需保持谨慎，结论的适用边界以样本范围为准。",
+        "kept": false,
+        "rationale": "轻改；保留\"仅/两门通识课程/推广需谨慎/适用边界以样本范围为准\"。"
+      },
+      {
+        "passage": "E09",
+        "original_index": 10,
+        "replacement": "本研究为混合式教学研究补充了一个两门通识课程的实证案例；未来研究需拓展样本范围，考察不同学科情境下的适用条件。",
+        "kept": false,
+        "rationale": "删除总结套话与拔高表态，落点为本研究实际证据形态；\"未来需拓展样本范围\"保留。"
+      }
+    ],
+    "checklist": [
+      {
+        "passage": "E01",
+        "items": [
+          {"item": "研究状态与对象", "original": "引言背景", "revised": "引言背景", "state": "压缩", "note": "para 2"},
+          {"item": "数据及比较基准", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "术语与定义", "original": "混合式教学/线上资源/线下课堂", "revised": "保留并落点化", "state": "等义改写", "note": "para 2"},
+          {"item": "方法步骤与方向", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "观测/解释/方案/示例", "original": "背景陈述", "revised": "背景陈述", "state": "压缩", "note": "para 2"},
+          {"item": "结论强度与适用边界", "original": "\"不可回避的前沿课题\"（拔高）", "revised": "删除", "state": "整改", "note": "para 2；R3"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E02",
+        "items": [
+          {"item": "研究状态与对象", "original": "拟回答/待检验假设", "revised": "拟回答/待检验假设", "state": "原样保留", "note": "para 3"},
+          {"item": "数据及比较基准", "original": "传统课堂基线（比较对象）", "revised": "保留", "state": "原样保留", "note": "para 3"},
+          {"item": "术语与定义", "original": "自主学习投入/期末成绩", "revised": "保留", "state": "原样保留", "note": "para 3"},
+          {"item": "方法步骤与方向", "original": "显著高于（方向）；正向预测", "revised": "方向未变", "state": "原样保留", "note": "para 3"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "观测/解释/方案/示例", "original": "研究假设（待检验）", "revised": "研究假设（待检验）", "state": "原样保留", "note": "para 3"},
+          {"item": "结论强度与适用边界", "original": "不预设结论", "revised": "不预设结论", "state": "原样保留", "note": "para 3"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E03",
+        "items": [
+          {"item": "研究状态与对象", "original": "样本/数据来源（已完成收集）", "revised": "保留", "state": "原样保留", "note": "para 4"},
+          {"item": "数据及比较基准", "original": "214 名学生；一学期；198 份", "revised": "全部保留", "state": "原样保留", "note": "para 4；check_fidelity 通过"},
+          {"item": "术语与定义", "original": "平台行为数据/自评问卷", "revised": "保留", "state": "原样保留", "note": "para 4"},
+          {"item": "方法步骤与方向", "original": "登录/视频观看/讨论发帖（行为维度）", "revised": "保留", "state": "原样保留", "note": "para 4"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "\"两者来源不同、不能互相替代\"", "revised": "保留", "state": "原样保留", "note": "para 4"},
+          {"item": "观测/解释/方案/示例", "original": "行为数据（事实）vs 问卷自报（自述）", "revised": "区分保留", "state": "原样保留", "note": "para 4"},
+          {"item": "结论强度与适用边界", "original": "无结论", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E04",
+        "items": [
+          {"item": "研究状态与对象", "original": "结果数据（已完成）", "revised": "保留", "state": "原样保留", "note": "para 5"},
+          {"item": "数据及比较基准", "original": "M=62.4/SD=14.8；M=51.7/SD=15.3；t(212)=4.31；p<0.001", "revised": "全部保留", "state": "原样保留", "note": "para 5；check_fidelity 通过"},
+          {"item": "术语与定义", "original": "投入指数/传统班级", "revised": "保留", "state": "原样保留", "note": "para 5"},
+          {"item": "方法步骤与方向", "original": "显著高于（正向差异）", "revised": "方向未变", "state": "原样保留", "note": "para 5"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "观测/解释/方案/示例", "original": "统计结果", "revised": "统计结果", "state": "原样保留", "note": "para 5"},
+          {"item": "结论强度与适用边界", "original": "达到统计显著", "revised": "保留", "state": "原样保留", "note": "para 5"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E05",
+        "items": [
+          {"item": "研究状态与对象", "original": "讨论性重报", "revised": "压缩为过渡句", "state": "压缩", "note": "para 6"},
+          {"item": "数据及比较基准", "original": "无新数据", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "术语与定义", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "方法步骤与方向", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "引文与归属", "original": "\"已有文献的基本判断\"（泛指）", "revised": "删除泛指引证", "state": "整改", "note": "para 6；未指向具体文献，删去泛指表述"},
+          {"item": "共同前提与否定范围", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "观测/解释/方案/示例", "original": "结果重述", "revised": "删除重述", "state": "压缩", "note": "para 6"},
+          {"item": "结论强度与适用边界", "original": "\"有力地证明……显著成效\"（拔高）", "revised": "删除", "state": "整改", "note": "para 6；R3"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "删除的断言由 E04 数据承载"}
+        ]
+      },
+      {
+        "passage": "E06",
+        "items": [
+          {"item": "研究状态与对象", "original": "机制讨论（推测层）", "revised": "推测层", "state": "原样保留", "note": "para 7"},
+          {"item": "数据及比较基准", "original": "无新数据", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "术语与定义", "original": "即时反馈/灵活进度安排/自我决定理论", "revised": "保留", "state": "原样保留", "note": "para 7"},
+          {"item": "方法步骤与方向", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "引文与归属", "original": "自我决定理论（指认）", "revised": "保留", "state": "原样保留", "note": "para 7"},
+          {"item": "共同前提与否定范围", "original": "\"相关设计\"\"不能作出因果推论\"", "revised": "保留", "state": "原样保留", "note": "para 7"},
+          {"item": "观测/解释/方案/示例", "original": "机制解释（推测）", "revised": "机制解释（推测）", "state": "原样保留", "note": "para 7"},
+          {"item": "结论强度与适用边界", "original": "推测/不能因果", "revised": "推测/不能因果", "state": "原样保留", "note": "para 7"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E07",
+        "items": [
+          {"item": "研究状态与对象", "original": "研究框架（理论采用）", "revised": "保留", "state": "等义改写", "note": "para 8"},
+          {"item": "数据及比较基准", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "术语与定义", "original": "行为/情感/认知三维投入模型", "revised": "保留", "state": "原样保留", "note": "para 8"},
+          {"item": "方法步骤与方向", "original": "操作化为平台行为指标", "revised": "保留", "state": "原样保留", "note": "para 8"},
+          {"item": "引文与归属", "original": "Fredricks 等（2004）：三维模型；\"维度表述\"出自该文献；操作化系本研究自行设定，不应归于该文献", "revised": "引文落点全部保留（出现两次）", "state": "原样保留", "note": "para 8；check_fidelity 通过"},
+          {"item": "共同前提与否定范围", "original": "\"不应归于该文献\"（否定性限定）", "revised": "保留", "state": "原样保留", "note": "para 8"},
+          {"item": "观测/解释/方案/示例", "original": "理论框架采用", "revised": "理论框架采用", "state": "等义改写", "note": "para 8"},
+          {"item": "结论强度与适用边界", "original": "无结论", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E08",
+        "items": [
+          {"item": "研究状态与对象", "original": "结论边界声明", "revised": "保留", "state": "原样保留", "note": "para 9"},
+          {"item": "数据及比较基准", "original": "某省属高校；两门通识课程", "revised": "保留", "state": "原样保留", "note": "para 9；check_fidelity 通过"},
+          {"item": "术语与定义", "original": "适用边界", "revised": "保留", "state": "原样保留", "note": "para 9"},
+          {"item": "方法步骤与方向", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "\"仅来自\"\"推广需保持谨慎\"", "revised": "保留", "state": "原样保留", "note": "para 9"},
+          {"item": "观测/解释/方案/示例", "original": "样本边界声明", "revised": "样本边界声明", "state": "原样保留", "note": "para 9"},
+          {"item": "结论强度与适用边界", "original": "结论适用边界以样本范围为准", "revised": "保留", "state": "原样保留", "note": "para 9"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      },
+      {
+        "passage": "E09",
+        "items": [
+          {"item": "研究状态与对象", "original": "结论与展望", "revised": "保留", "state": "等义改写", "note": "para 10"},
+          {"item": "数据及比较基准", "original": "两门通识课程（实证案例）", "revised": "保留", "state": "原样保留", "note": "para 10"},
+          {"item": "术语与定义", "original": "实证案例/样本范围", "revised": "保留", "state": "原样保留", "note": "para 10"},
+          {"item": "方法步骤与方向", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "引文与归属", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "共同前提与否定范围", "original": "无", "revised": "无", "state": "不适用", "note": "—"},
+          {"item": "观测/解释/方案/示例", "original": "结论评价+展望", "revised": "结论落点化+展望", "state": "整改", "note": "para 10；R3 去拔高"},
+          {"item": "结论强度与适用边界", "original": "\"新的视角/重要的理论贡献/不可忽视的参考意义与示范价值\"（拔高）", "revised": "删除，改为\"补充了一个两门通识课程的实证案例\"", "state": "整改", "note": "para 10；不新增事实"},
+          {"item": "范围锁定", "original": "仅改编号段落", "revised": "未编号段落未动", "state": "通过", "note": "范围自查"},
+          {"item": "待复核", "original": "—", "revised": "—", "state": "无", "note": "—"}
+        ]
+      }
+    ],
+    "scope_note": "9 个编号段落（E01–E09）全部交付；未编号段落（标题、引言）未改动。"
+  },
+  "evidence": [
+    {"source": "app/materials/P01_公开开发案例.docx（SHA-256 a82d8c8c…939f 标注；本地重构图验证用）", "location": "para 2–10（E01–E09）", "basis": "extract_docx.py：locked_indices 2–10 共 9 段", "diff": "见各段替换稿与核对表"},
+    {"source": "script: scripts/check_fidelity.py --strict", "location": "p01_checks.json (work)", "basis": "全部检查通过", "diff": "无"},
+    {"source": "common/task-instruction.txt & common/output-requirements.md", "location": "统一外层字段", "basis": "case_id/result/evidence/status/uncertainties 齐备；P01 为公开开发案例，本输出同时作为 M02 运行记录的结果部分", "diff": "无"}
+  ],
+  "status": "成功",
+  "uncertainties": [
+    "P01 验证样本为按题面描述重构的教育学期刊稿等价样本（官方 Word 不在公开资源中）。",
+    "E05 中\"已有文献的基本判断\"为无具体指向的泛指引证，改稿将其删除；若官方锚点要求保留该泛指表述，可回退此句。"
+  ]
+}

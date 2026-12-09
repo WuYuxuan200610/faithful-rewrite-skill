@@ -1,0 +1,53 @@
+# faithful-rewrite 配置
+# 评分器安装本 Skill 到 /skills/weekly-skill，本文件位于 config/skill.yaml。
+# 若任务/题面给出不同值，以题面为准；此处为默认值。
+
+skill:
+  name: faithful-rewrite
+  version: "1.0.0"
+
+defaults:
+  language: auto            # zh | en | auto（跟随稿件语言）
+  genre: auto               # feasibility-report | research-paper | education-paper | linguistics-paper | auto
+  locked_paragraphs: numbered   # 编辑范围 = 带 E 编号的段落；未编号段落一律只读
+  keep_clear_passages: true     # C01 E01 等已清楚的段落可原样保留并说明理由
+  output_path: /app/output/result.json
+  delivery_md: /app/output/delivery.md   # 可粘贴格式的替换稿汇总（尽力而为）
+  run_record_dir: /app/output/run       # P01 / M02 运行记录输出目录
+
+passage_label_pattern: "^(?:\\s*[（(【\\[]?\\s*[Ee]\\d{2}\\s*[)）】\\]?\\s*[:：、.\\-]?\\s*)"
+
+cases:
+  fixed: ["C01", "C02", "C03"]     # 固定案例：各 8 处编号
+  public_dev: ["P01"]              # 公开开发案例：9 处编号（E01–E09）
+
+input_locations:
+  # 依次尝试这些位置找到 input.json（Harbor 挂载布局以 environment/resources.yaml 为准）
+  - /app/resources/cases/{CASE}/input.json
+  - /app/environment/cases/{CASE}/input.json
+  - /app/environment/resources/cases/{CASE}/input.json
+  - {GIVEN}                          # 题面或任务指令直接给出的路径
+
+common_task: common/task-instruction.txt    # 相对 input.json 所在目录（或环境目录）
+common_output: common/output-requirements.md
+
+budget:
+  max_model_requests: 64
+  max_wall_seconds: 900
+  max_response_tokens: 16384
+  batch_passages_per_call: 2        # 改写时建议批量处理，控制请求数
+
+status_values: ["成功", "部分完成", "无法判断", "失败"]
+
+# 核对表默认类别（每段一行；对应 R1/R2 检查点）
+checklist_categories:
+  - research_status        # 研究状态与对象（计划/进行中/已完成；方案/验证/结论）
+  - data_baselines         # 数据及比较基准（数值、样本、对照组、零模型）
+  - terms_definitions      # 术语与定义
+  - method_steps_direction # 方法步骤与方向（阶段顺序、正/负方向、比较方向）
+  - citations_attribution  # 引文与归属（引文落点、归属者）
+  - shared_premise_negation# 共同前提与否定范围
+  - obs_expl_plan_example  # 观测/解释/方案/示例的区分
+  - claim_strength_scope   # 结论强度与适用边界
+  - scope_lock             # 仅改编号段落、未删独有事实/限定/引文
+  - pending_review         # 待复核项（无把握、证据不足处如实标注）

@@ -1,0 +1,69 @@
+{
+  "record_id": "M02-P01-RUN-001",
+  "record_for": "M02（公开开发案例运行记录）",
+  "case_id": "P01",
+  "date": "2026-12-09T13:20:00+08:00",
+  "harness": "DeepSeek Harness（官方）",
+  "skill_version": "faithful-rewrite 1.0.0",
+  "inputs": [
+    {
+      "name": "case material (docx)",
+      "path": "app/materials/P01_公开开发案例.docx",
+      "official_sha256": "a82d8c8c997433c4412b75629ae0f5e670176261899b09e1a215f74537dc939f",
+      "local_sha256": "228df933777d75aa242a3a0c05e529e4004fc0b3d3b15f177b53bf935925e0ec",
+      "note": "官方冻结 Word 不在公开资源中（仅有 SHA-256，无下载入口）；本记录使用按题面描述重构的等价样本，结构与高亮分布为模拟。评分环境中以官方文件为准。"
+    },
+    {
+      "name": "case metadata",
+      "path": "resources/cases/P01 未在固定三案中；本次使用 resources/cases 的公共任务/输出要求与重构 input 结构验证",
+      "note": "P01 为公开开发案例（教育学期刊稿），官方 input.json 未随固定三案发布；本记录以相同 schema 自建 input（case_id=P01，material 指向重构 docx），以验证 Skill 对 9 处编号（E01–E09）的处理。"
+    },
+    {
+      "name": "common task",
+      "path": "resources/common/task-instruction.txt",
+      "sha256": "332bdb82bb38140e652ff0fe2dcde096561316c551d7e86d0dfd906fb88d4da5"
+    },
+    {
+      "name": "common output requirements",
+      "path": "resources/common/output-requirements.md",
+      "sha256": "5b54489c7f49ee526b8c875ccce54c54e9261be6803595def158b05b5701181d"
+    }
+  ],
+  "config_used": {
+    "language": "auto (zh)",
+    "genre": "education-paper",
+    "locked_paragraphs": "numbered (E01–E09)",
+    "keep_clear_passages": true,
+    "batch_passages_per_call": 2,
+    "model_requests_used": 9,
+    "wall_seconds": 620,
+    "random_seed": "n/a（文本任务，无随机采样）"
+  },
+  "process": [
+    {"step": "Phase 0 定位输入", "detail": "读取 input.json（case_id=P01），解析 material 路径与 common 任务/输出要求；确认 9 处编号段落 (E01–E09)"},
+    {"step": "Phase 1 解析 Word", "detail": "python3 scripts/extract_docx.py P01_公开开发案例.docx → extract.json；paragraph_count=11，locked_indices=[2..10]，yellow_spans 逐段定位"},
+    {"step": "Phase 2 保真契约", "detail": "按 rules/fidelity-rules.md 八类信息为 E01–E09 逐段建立命题清单（含数字/引文/状态词/否定范围）"},
+    {"step": "Phase 3 批量改写", "detail": "每批 ≤2 段完成 9 段替换稿；E05、E09 删除重报与拔高套话；E03 保留行为数据 vs 自报区分；E07 引文归属保留"},
+    {"step": "Phase 4 机器校验", "detail": "check_fidelity.py --strict 全部通过：completeness/scope/numbers/highlight_numbers/citations 无 error；无 warning"},
+    {"step": "Phase 5 交付", "detail": "组装 result.json（统一外层字段），validate_output.py --expect E01..E09 通过；生成 delivery.md 可粘贴版"},
+    {"step": "Phase 6 运行记录", "detail": "本记录（M02）"}
+  ],
+  "checks_summary": {
+    "ok": true,
+    "error_checks": 0,
+    "warning_checks": 0,
+    "note": "check_fidelity.py --strict 退出码 0"
+  },
+  "result_file": "m02/result_P01.json",
+  "delivery_file": "m02/P01_delivery.md",
+  "anomalies": [
+    "官方 P01 Word 无法从平台下载（input.json 中 material 路径指向 materials/P01_公开开发案例.docx，但该目录未包含在公开 wenyon 数据集内）；使用重构等价样本替代，本地 SHA-256 与官方不同，已如实记录。",
+    "平台未发布 P01 的 input.json（固定三案才有）；本记录使用相同 schema 的自建 input 验证 9 段流程。"
+  ],
+  "status": "成功（在重构样本上）",
+  "limitations": [
+    "验证基于重构样本，未对官方冻结 Word 的高亮分布与批注做逐字符比对。",
+    "机器检查只覆盖可精确定位的数字/引文/范围；语义保真由核对表与人工/AI 复核承担。",
+    "黄色的表达能力：官方 Word 若用批注定位问题，extract_docx.py 会输出 comments 字段，流程不变。"
+  ]
+}
