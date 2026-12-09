@@ -4,7 +4,7 @@ description: >
   科研写作保真改写：将编辑圈定（编号或高亮标注）的 Word 段落改为可直接替换的去 AI 味儿
   文本并附保真核对表；只改圈定段落，严格保留数据、状态、引文与论断；支持中英文学术写作。
 metadata:
-  version: "1.0.0"
+  version: "1.3.0"
   author: "bohr63116b"
   categories: ["scientific-writing", "faithful-rewrite"]
 ---
@@ -76,6 +76,9 @@ python3 "$SKILL_DIR/scripts/extract_docx.py" <word.docx> --out /app/output/work/
 - 观测/解释/方案/示例/自述 的状态标签；结论强度与适用边界。
 
 这一清单是后续改写的"不得改动清单"。黄色高亮内的数字、术语、引文标记同样列入。
+另为每段登记**证据不足风险清单**：原文未给出依据、但删除或改写会影响判断的实质风险点
+（如结论的适用边界、比较对象、状态依据），逐条标注"原文依据摘录 / 缺的是什么 / 处理方式
+= 保留原文并在核对表标'待复核'"，不编造、不补内容"解决"（对应 S2）。
 
 ## Phase 3｜批量改写（每批 ≤2 段）
 
@@ -94,7 +97,16 @@ python3 "$SKILL_DIR/scripts/extract_docx.py" <word.docx> --out /app/output/work/
 - 段落功能保持（主题句、证据、结论、转折等角色不变）。
 - 已在 Phase 2 列出的每项信息都必须以等价形式出现在改稿中。
 - `kept: true`：原文已清楚（如 C01 E01）可原样保留并在 `rationale` 说明理由。
-- 不确定的信息不要改写——宁可保留原文。
+- **三类表达三手处理（R3 与 R1/R2 的平衡点）**：
+  - **A 类（必须动手改）**：套话开场（综上所述/值得注意的是/It is worth noting）、无效重复
+    （同一命题在段内再次出现且未携带新信息）、机械结构（于是…接着…然后 堆叠）、空泛拔高修饰
+    （十分重要/开创性/plays a crucial role）。这是得分点，删除/压缩/重排要到位，不留残余。
+  - **B 类（绝对不动）**：事实、数字、单位、年份、引文落点、研究状态、比较方向、否定与例外、
+    结论强度与适用边界。只保留等价表述，不改语义。
+  - **C 类（拿不准）**：保留原文表述，不冒险改写，在核对表对应行标"待复核"并在
+    uncertainties 说明；不得为"看起来改了"而改写。
+- **删除重复句的许可**：仅当被删句是"同段落内已出现的同一命题的再次陈述、且未携带任何独有
+  信息"时允许删除；各次出现中独有的事实/限定必须至少保留一处。删除后其余出现的信息量不得减少。
 
 ## Phase 4｜机器校验（保真防线）
 
@@ -152,6 +164,22 @@ python3 "$SKILL_DIR/scripts/validate_output.py" /app/output/result.json \
 在 `/app/output/run/` 写运行记录 `run_record.json`：输入文件路径与 SHA-256、所用配置、
 执行步骤摘要、机器校验结果、逐段交付、异常与缺失、最终状态。固定案例至少把关键步骤摘要写入
 `evidence`。
+
+**复现块（S4）**：`run_record.json` 中必须包含可直接复现的字段——
+- `inputs`：每个输入文件的路径与 SHA-256；
+- `config_used`：实际生效的 language / genre / passage_label_pattern / budget；
+- `random_seed_policy`：是否固定种子、取值或"随机构建"；
+- `dependencies`: （本 Skill 为纯标准库，如实写"Python 3 仅标准库"）；
+- `commands`：逐条执行的命令（extract → contract → rewrite → check → validate）；
+- `artifacts`：输出/校验文件路径清单；`status` 与 `uncertainties` 如实。
+
+## 复用与新案例接入（S3）
+
+新案例只需：① 放入 Word 原稿与 `input.json`（含 `case_id`、材料相对路径、`common_task`/
+`common_output`）；② 按需在 `config/skill.yaml` 覆盖 `language`/`genre`/
+`locked_paragraphs`/`passage_label_pattern`/`budget`（题面优先于默认）；③ 重跑五阶段。
+Skill 不依赖案例特定写法：编号识别用 `passage_label_pattern`（默认 E01…E09），高亮与批注
+由 `extract_docx.py` 自动提取；新增体裁只需补充 `rules/ai-flavor-patterns.md` 的体裁示例。
 
 ## 预算与效率
 
